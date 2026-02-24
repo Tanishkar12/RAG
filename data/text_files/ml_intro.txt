@@ -1,0 +1,5 @@
+Machine learning (ML) is a branch of artificial intelligence (AI) that allows systems to automatically learn and improve from 
+    data without being explicitly programmed, using algorithms to find patterns and make decisions or predictions. 
+    It works by training models on large datasets, enabling them to improve performance and accuracy with more experience, powering applications 
+    from personalized recommendations to self-driving cars. Key types include supervised (labeled data), unsupervised (pattern finding in unlabeled data),
+      and reinforcement learning (trial-and-error). 
